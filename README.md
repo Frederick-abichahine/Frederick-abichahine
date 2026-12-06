@@ -54,7 +54,7 @@
   [1] Email        : frederickabichahine@gmail.com
   [2] University   : frederick.abichahine@studenti.unitn.it
   [3] LinkedIn     : <a href="https://linkedin.com/in/frederick-abi-chahine" target="_blank">linkedin.com/in/frederick-abi-chahine</a>
-  [4] Instagram    : <a href="https://instagram.com/frederick.a.chahine" target="_blank">instagram.com/frederick.a.chahine</a>
+  [4] Instagram    : <a href="https://instagram.com/freddysseus" target="_blank">instagram.com/freddysseus</a>
 </pre>
 </br>
 
