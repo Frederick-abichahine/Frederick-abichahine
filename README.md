@@ -18,11 +18,12 @@
 </p>
 
 <pre>
-  [1] M.Sc. in Quantitative & Computational Biology @ <a href="https://www.unitn.it" target="_blank">University of Trento (UniTn)</a>
-  [2] B.Sc. in Bioinformatics @ <a href="https://www.lau.edu.lb" target="_blank">Lebanese American University (LAU)</a>
-  [3] Mentored 400+ tech minds
-  [4] <a href="https://instagram.com/fred_draws">Pencil artist</a> & chess player
-  [5] Integrating machine learning and mathematical modeling to support the development and optimization of mRNA-based therapeutics
+  [1] Intelligent Systems Computational Biologist Intern @ <a href="https://www.cosbi.eu/">COSBI (Microsoft Research x UniTN)</a>
+  [2] M.Sc. in Quantitative & Computational Biology @ <a href="https://www.unitn.it" target="_blank">University of Trento (UniTn)</a>
+  [3] B.Sc. in Bioinformatics @ <a href="https://www.lau.edu.lb" target="_blank">Lebanese American University (LAU)</a>
+  [4] Mentored 400+ tech minds
+  [5] <a href="https://instagram.com/fred_draws">Pencil artist</a> & chess player
+  [6] Integrating machine learning and mathematical modeling to support the development and optimization of mRNA-based therapeutics
 </pre>
 </br>
 
